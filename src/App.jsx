@@ -10,6 +10,8 @@ function App() {
   return (
     <div>
       <h1>My Money </h1>
+      <div>Check
+      </div>
       <div>
         
       </div>
